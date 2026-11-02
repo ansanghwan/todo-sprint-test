@@ -712,7 +712,7 @@ export default function Dashboard() {
                             />
                           </div>
                         ) : (
-                          <div className="mt-2.5 grid gap-4 lg:mt-6 lg:grid-cols-2 lg:gap-8">
+                          <div className="mt-2.5 gap-4 lg:mt-6 lg:grid lg:grid-cols-2 lg:gap-8">
                             <div className="relative min-h-34 rounded-2xl bg-todo-background p-4 lg:min-h-48 lg:p-6">
                               <p className="text-sm font-semibold tracking-[-0.03em] text-point-soft lg:text-base">
                                 TO DO
@@ -726,7 +726,7 @@ export default function Dashboard() {
                                 </p>
                               ) : pendingTodos.length > 0 ? (
                                 <div className={goalTodoScrollClass}>
-                                  <ul className="lg:space-y-1">
+                                  <ul className="w-full lg:space-y-1">
                                     {pendingTodos.map((todo) => (
                                       <TodoItem
                                         key={todo.id}
@@ -825,7 +825,7 @@ export default function Dashboard() {
                                 </p>
                               ) : completedTodos.length > 0 ? (
                                 <div className={goalTodoScrollClass}>
-                                  <ul className="lg:space-y-1">
+                                  <ul className="w-full lg:space-y-1">
                                     {completedTodos.map((todo) => (
                                       <TodoItem
                                         key={todo.id}

@@ -273,7 +273,7 @@ export default function GoalDetailPage() {
                       />
                     </div>
                   ) : (
-                    <ul className="flex flex-col gap-2">
+                    <ul className="flex w-full flex-col gap-2">
                       {todoItems.map((todo) => (
                         <TodoItem
                           key={todo.id}
@@ -361,7 +361,7 @@ export default function GoalDetailPage() {
           <div className="mb-2.5 md:flex md:h-10 md:items-center">
             <h3 className={goalSecTitle}>DONE</h3>
           </div>
-          <div className="relative min-h-34 rounded-2xl bg-white-section p-4 md:flex md:max-h-144 md:flex-col lg:flex-1 lg:p-6">
+          <div className="relative min-h-34 rounded-2xl bg-white-section p-4 md:flex md:max-h-144 md:flex-col lg:flex-1 lg:p-6 [&_button[aria-pressed=false]_svg_path]:stroke-point-soft [&_button[aria-pressed=true]_svg_path]:fill-point-soft">
             {doneQuery.isPending ? (
               <div role="status" aria-busy="true">
                 <span className="sr-only">{nextIntlTodo('loadingTodos')}</span>
@@ -383,7 +383,7 @@ export default function GoalDetailPage() {
                       />
                     </div>
                   ) : (
-                    <ul className="flex flex-col gap-2">
+                    <ul className="flex w-full flex-col gap-2">
                       {doneItems.map((todo) => (
                         <TodoItem
                           key={todo.id}

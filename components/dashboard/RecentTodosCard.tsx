@@ -88,7 +88,7 @@ export default function RecentTodosCard({
           </div>
         ) : todos.length > 0 ? (
           <div className="size-full max-md:flex max-md:flex-col max-md:justify-center">
-            <ul className="grid h-full grid-rows-4 max-md:max-h-70">
+            <ul className="flex size-full flex-col max-md:max-h-70 [&>li]:min-h-0 [&>li]:shrink-0 [&>li]:basis-1/4">
               {todos.map((todo) => (
                 <TodoItem
                   key={todo.id}
