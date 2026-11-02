@@ -251,7 +251,7 @@ export default function GoalDetailPage() {
             </div>
           </div>
 
-          <div className="relative min-h-34 rounded-2xl bg-todo-background p-4 md:flex md:max-h-144 md:flex-col lg:flex-1 lg:p-6">
+          <div className="relative min-h-34 rounded-2xl bg-todo-background p-4 md:flex md:max-h-144 md:flex-col lg:flex-1 lg:p-6 [&_button[aria-pressed=false]_svg_path]:stroke-point-soft [&_button[aria-pressed=true]_svg_path]:fill-point-soft">
             {todoQuery.isPending ? (
               <div role="status" aria-busy="true">
                 <span className="sr-only">{nextIntlTodo('loadingTodos')}</span>

@@ -713,7 +713,7 @@ export default function Dashboard() {
                           </div>
                         ) : (
                           <div className="mt-2.5 gap-4 lg:mt-6 lg:grid lg:grid-cols-2 lg:gap-8">
-                            <div className="relative min-h-34 rounded-2xl bg-todo-background p-4 lg:min-h-48 lg:p-6">
+                            <div className="relative min-h-34 rounded-2xl bg-todo-background p-4 lg:min-h-48 lg:p-6 [&_button[aria-pressed=false]_svg_path]:stroke-point-soft [&_button[aria-pressed=true]_svg_path]:fill-point-soft">
                               <p className="text-sm font-semibold tracking-[-0.03em] text-point-soft lg:text-base">
                                 TO DO
                               </p>
@@ -812,7 +812,7 @@ export default function Dashboard() {
                                   </div>
                                 )}
                             </div>
-                            <div className="flex min-h-20 flex-col p-4 lg:min-h-48 lg:p-6">
+                            <div className="flex min-h-20 flex-col p-4 lg:min-h-48 lg:p-6 [&_button[aria-pressed=false]_svg_path]:stroke-point-soft [&_button[aria-pressed=true]_svg_path]:fill-point-soft">
                               <p className="text-sm font-semibold tracking-[-0.03em] text-muted lg:text-base">
                                 DONE
                               </p>
